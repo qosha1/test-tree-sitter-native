@@ -1,0 +1,13 @@
+{
+  "name": "test-tree-sitter-native",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "echo 'no build step' && true",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "tree-sitter": "0.25.0"
+  }
+}
